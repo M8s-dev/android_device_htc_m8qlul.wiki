@@ -22,9 +22,7 @@ You and me both, so join the club!
 
 Recently (I think somewhere around July, 2015) HTC released a phone with the unfortunate name *One M8S*. At face value you'd think there isn't much different between this phone and the somewhat older M8, but, nothing could be further from the truth.
 
-#### So... what's the difference?
-
-The camera is different: it's a whopping 13 megapixel camera, instead of a 4 mega-ultra-whatever. But not to fret: the M8s still has the 'duo' camera feature, that enables you to change the focus of a photo after taking it. Impressive right? Yeah. It was one of the M8's key selling points, and it will bring you at least 15 minutes of pleasure after which you'll probably stop caring for it altogether.
+First of all, the camera is different: it's a whopping 13 megapixel camera, instead of a 4 mega-ultra-whatever. But not to fret: the M8s still has the 'duo' camera feature, that enables you to change the focus of a photo after taking it. Impressive right? Yeah. It was one of the M8's key selling points, and it will bring you at least 15 minutes of pleasure after which you'll probably stop caring for it altogether.
 
 But of _cores_! There's also some stuff that will keep you happy for more than just 15 minutes.
 
