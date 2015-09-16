@@ -6,11 +6,19 @@ Want to help out? Please do! Just create an issue or whatever, then again, if yo
 
 #### What the heck is this place?
 
-This is the wiki of a github repository that aims to get the Android distribution *Cyanogenmod*, version 12.1, to work on the HTC One M8s. **Not** the same as the HTC One M8!
+This is the wiki of a Github repository in which I aim to get the Android distribution *Cyanogenmod*, version 12.1, to work on the HTC One M8s phone. That phone is **not** the same as the HTC One M8! It's better, **much** better!
 
-#### Doesn't this already exist?
+#### Really?
 
-Man, I wish! But unfortunately, up until now the answer is still **no**. Cyanogenmod does exist for the HTC One M8: a very different phone. Confused? Join the club!
+Yes. It has to. Because I paid big bucks for that phone, that's why.
+
+#### But doesn't this already exist?
+
+Cyanogenmod on the HTC One M8s? Man, I wish! But unfortunately, up until now the answer is still **no**, it doesn't. Cyanogenmod *does* exist for the HTC One M8 but like I said, that's a very different phone!
+
+#### I'm Confused.
+
+You and me both, so join the club!
 
 Recently (I think somewhere around July, 2015) HTC released a phone with the unfortunate name *One M8S*. At face value you'd think there isn't much different between this phone and the somewhat older M8, but, nothing could be further from the truth.
 
