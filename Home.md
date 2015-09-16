@@ -24,9 +24,9 @@ Recently (I think somewhere around July, 2015) HTC released a phone with the unf
 
 First of all, the camera is different: it's a whopping 13 megapixel camera, instead of a 4 mega-ultra-whatever. But not to fret: the M8s still has the 'duo' camera feature, that enables you to change the focus of a photo after taking it. Impressive right? Yeah. It was one of the M8's key selling points, and it will bring you at least 15 minutes of pleasure after which you'll probably stop caring for it altogether.
 
-But of _cores_! There's also some stuff that will keep you happy for more than just 15 minutes.
+But of _cores_! There's also some stuff that will keep you happy for more than just 15 minutes. Whereas the One M8 has a cute little 32 bit Snapdragon 801 quad core processor, the M8s packs a 64-bit, octa-core Snapdragon 615 processor! Cowabunga!
 
-For starters, whereas the One M8 has a cute little 32 bit Snapdragon 801 quad core processor, the M8s packs a 64-bit, octa-core Snapdragon 615 processor! Cowabunga! (By the way, they call this a *little BIG* processor because four cores run at a lower speed and lower power consumption, and four at higher speed/higher power consumption. Meaning your phone won't drain as fast.)
+(By the way, they call this a *little BIG* processor because four cores run at a lower speed and lower power consumption, and four at higher speed/higher power consumption. Meaning your phone won't drain as fast.)
 
 Thirdly, the battery was somewhat improved: from 2600mAh (One M8) to 2840mAh (one M8s). 
 
