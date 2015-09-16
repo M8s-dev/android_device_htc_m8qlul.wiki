@@ -1,6 +1,8 @@
 # Cyanogenmod 12.1 on the HTC One M8S
 
-Right now this place is just to collect info about this repository, to prevent me from going totally crazy. Want to help out? Please do! Just create an issue or whatever, then again, if you got on this wiki you probably know what to do. If not, you can also contact me (`voidzero`) on Freenode IRC.
+Right now this place is just to collect info about the current status of the Cyanogenmod-On-The-HTC-One-M8s Port, and this repository, in order to prevent me from going totally crazy.
+
+Want to help out? Please do! Just create an issue or whatever, then again, if you got on this wiki you probably know what to do. If not, you can also contact me (`voidzero`) on Freenode IRC.
 
 #### What the heck is this place?
 
